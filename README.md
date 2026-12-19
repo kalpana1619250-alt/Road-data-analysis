@@ -1,20 +1,5 @@
-# Road Accident Analysis Using Python Libraries
+# Road Accident Analysis Using Python
 
-## Project Overview
-Analyzed road accident data using Python to identify accident patterns and trends.
-
-## Libraries Used
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-## Key Activities
-- Data cleaning and preprocessing.
-- Date and time analysis.
-- Exploratory Data Analysis (EDA).
-- Data visualization.
-- Identifying accident trends and patterns.
-
-## Conclusion
-Gained practical experience in Python libraries, data analysis, and visualization to extract meaningful insights from road accident data.
+Analyzed road accident data using Python libraries: Pandas, NumPy, Matplotlib, and Seaborn.
+Performed data cleaning, date and time analysis, and Exploratory Data Analysis (EDA).
+Created visualizations to identify accident patterns, trends, and meaningful insights.
